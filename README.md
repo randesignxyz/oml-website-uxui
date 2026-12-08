@@ -14,6 +14,8 @@ npm run dev
 
 3. Open the website URL printed in the terminal (normally http://127.0.0.1:4173). If that port is busy, the dev server automatically selects the next available port. Press Ctrl+C in the terminal to stop.
 
+The dev command automatically refreshes the browser when project files change (checked every second), while keeping the current page URL. Restart an already running dev server and refresh the browser once to enable it. This feature is local to `npm run dev`.
+
 The dev command uses Python 3's built-in static web server. No build step, npm dependencies, `npm install`, or API keys are required. You can also run `python3 -m http.server 4173 --bind 127.0.0.1` directly. If Python is unavailable, serve this folder using your preferred static web server.
 
 ## Files to edit
